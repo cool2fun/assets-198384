@@ -1,0 +1,25 @@
+{
+	"version": 1,
+	"fileList": [
+		"index.html",
+		"style.css",
+		"css/main.css",
+		"css/diagnostics.css",
+		"data.json",
+		"appmanifest.json",
+		"manifest.json",
+		"offline.json",
+		"favicon.ico",
+		"lib/runtimeData.js",
+		"lib/application.js",
+		"lib/aspectRatio.js",
+		"lib/commonFixes.js",
+		"lib/diagnostics.js",
+		"lib/rotationLock.js",
+		"lib/yandexGamesWrapper.js",
+		"bin/BrainrotTsunamiStrong_Web_YandexGames.loader.js",
+		"bin/BrainrotTsunamiStrong_Web_YandexGames.data.br",
+		"bin/BrainrotTsunamiStrong_Web_YandexGames.framework.js.br",
+		"bin/BrainrotTsunamiStrong_Web_YandexGames.wasm.br"
+	]
+}

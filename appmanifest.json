@@ -1,0 +1,12 @@
+{
+  "name": "Brainrot Tsunami",
+  "short_name": "Brainrot Tsunami",
+  "description": "Brainrot Tsunami game",
+  "start_url": "index.html",
+  "display": "fullscreen",
+  "orientation": "landscape",
+  "background_color": "#000000",
+  "icons": [
+    { "src": "img/mirragames_144x144.png", "sizes": "144x144", "type": "image/png" }
+  ]
+}
